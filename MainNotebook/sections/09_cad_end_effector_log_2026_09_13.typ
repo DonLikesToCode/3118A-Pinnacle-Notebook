@@ -50,4 +50,4 @@ The rollers face opposite directions so they draw the pinnacle inward instead of
   ) <fig-end-effector-polycarbonate-top>
 ]
 
-#sign-page("Don Dao", "Zaid Asad")
+#sign-page("Don Dao", "Zaid Asad", "September 13, 2026")

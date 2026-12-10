@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+  <rect width="1000" height="380" rx="14" fill="#f8fafc"/>
+  <text x="500" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Half-cutting a flex wheel</text>
+
+  <g font-family="Arial, sans-serif" fill="#172033">
+    <rect x="25" y="62" width="290" height="260" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="55" cy="90" r="17" fill="#1e3a5f"/>
+    <text x="55" y="96" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1</text>
+    <text x="170" y="96" text-anchor="middle" font-size="17" font-weight="700">Seat the wheel in the guide</text>
+    <ellipse cx="145" cy="205" rx="70" ry="78" fill="#7eaac1" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="145" cy="205" rx="28" ry="34" fill="#e2e8f0" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="145" cy="205" rx="10" ry="13" fill="#475569"/>
+    <path d="M75 205 C78 248 110 282 145 283 C180 282 212 248 215 205" fill="none" stroke="#1e3a5f" stroke-width="8"/>
+    <text x="170" y="306" text-anchor="middle" font-size="14">Flex wheel held by printed cylinder</text>
+
+    <rect x="355" y="62" width="290" height="260" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="385" cy="90" r="17" fill="#1e3a5f"/>
+    <text x="385" y="96" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2</text>
+    <text x="500" y="96" text-anchor="middle" font-size="17" font-weight="700">Guide the box cutter</text>
+    <ellipse cx="495" cy="211" rx="72" ry="76" fill="#7eaac1" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="495" cy="211" rx="27" ry="31" fill="#e2e8f0" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="495" cy="211" rx="10" ry="12" fill="#475569"/>
+    <path d="M423 211 C427 251 458 281 495 287 C532 281 563 251 567 211" fill="none" stroke="#1e3a5f" stroke-width="8"/>
+    <path d="M580 130 L520 199" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+    <path d="M520 199 L512 179 L534 191 Z" fill="#dc2626"/>
+    <path d="M448 251 C468 270 521 272 542 250" fill="none" stroke="#f59e0b" stroke-width="4" stroke-dasharray="7 6"/>
+    <text x="500" y="306" text-anchor="middle" font-size="14">The jig guides the cut</text>
+
+    <rect x="685" y="62" width="290" height="260" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="715" cy="90" r="17" fill="#1e3a5f"/>
+    <text x="715" y="96" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">3</text>
+    <text x="830" y="96" text-anchor="middle" font-size="17" font-weight="700">Use the half-cut wheel</text>
+    <ellipse cx="830" cy="205" rx="36" ry="78" fill="#7eaac1" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="830" cy="205" rx="15" ry="34" fill="#e2e8f0" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="830" cy="205" rx="6" ry="13" fill="#475569"/>
+    <text x="830" y="306" text-anchor="middle" font-size="14">More compressible wheel for the intake</text>
+  </g>
+
+  <path d="M325 190 L343 190" stroke="#64748b" stroke-width="4"/>
+  <path d="M343 190 L333 183 L333 197 Z" fill="#64748b"/>
+  <path d="M655 190 L673 190" stroke="#64748b" stroke-width="4"/>
+  <path d="M673 190 L663 183 L663 197 Z" fill="#64748b"/>
+  <text x="500" y="358" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#64748b">Concept sketch only, not to scale.</text>
+</svg>

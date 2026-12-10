@@ -4,8 +4,7 @@
 // -----------------------------------------------------------------------------
 // Owns the global dark-mode theme, the EDP color-coded outline engine, and
 // page-numbering flow: front matter (team overview + indices) stays bare and
-// unnumbered; the counter resets right before the first log entry so the first
-// log lands on "Page 1".
+// unnumbered, while outline and log page numbers follow the rendered PDF.
 // Shared helper functions (edp-header, sign-page, colors) live in _style.typ.
 // =============================================================================
 
@@ -115,9 +114,13 @@
 )
 #pagebreak()
 
-// 3) Numbered log pages: frame turns on + counter resets so this next page = 1
+#set page(width: 8.5in, height: 11in, margin: 0pt)
+#include "sections/01_innovate_award_submission_2026_10_16.typ"
+#pagebreak()
+#set page(paper: "a4", margin: (x: 0.8in, y: 0.8in))
+
+// 3) Numbered log pages: the frame turns on; the page counter remains continuous.
 #numbered.update(true)
-#context counter(page).update(1)
 #notebook-date.update("September 9, 2026")
 
 // =============================================================================
@@ -149,3 +152,52 @@
 #include "sections/08_cad_drive_train_log_2026_09_13.typ"
 #pagebreak()
 #include "sections/09_cad_end_effector_log_2026_09_13.typ"
+#pagebreak()
+
+#notebook-date.update("September 14, 2026")
+#include "sections/36_lift_cad_log_2026_09_14.typ"
+#pagebreak()
+
+#notebook-date.update("Week of September 13, 2026")
+#include "sections/12_build_log_week_2026_09_13.typ"
+#pagebreak()
+#notebook-date.update("Week of September 20, 2026")
+#include "sections/14_build_log_week_2026_09_20.typ"
+#pagebreak()
+#notebook-date.update("Week of September 27, 2026")
+#include "sections/16_build_log_week_2026_09_27.typ"
+#pagebreak()
+#include "sections/17_programming_log_week_2026_09_27.typ"
+#pagebreak()
+#notebook-date.update("Week of October 4, 2026")
+#include "sections/18_build_log_week_2026_10_04.typ"
+#pagebreak()
+#include "sections/19_programming_log_week_2026_10_04.typ"
+#pagebreak()
+#notebook-date.update("October 5, 2026")
+#include "sections/37_competition_log_league_night_2_2026_10_05.typ"
+#pagebreak()
+#notebook-date.update("Week of October 11, 2026")
+#include "sections/20_build_log_week_2026_10_11.typ"
+#pagebreak()
+#include "sections/21_programming_log_week_2026_10_11.typ"
+#pagebreak()
+#notebook-date.update("Week of October 18, 2026")
+#include "sections/22_build_log_week_2026_10_18.typ"
+#pagebreak()
+#include "sections/23_programming_log_week_2026_10_18.typ"
+#pagebreak()
+#notebook-date.update("October 19, 2026")
+#include "sections/38_competition_log_league_night_3_2026_10_19.typ"
+#pagebreak()
+#notebook-date.update("Week of October 25, 2026")
+#include "sections/24_build_log_week_2026_10_25.typ"
+#pagebreak()
+#include "sections/25_programming_log_week_2026_10_25.typ"
+#pagebreak()
+#notebook-date.update("November 2, 2026")
+#include "sections/39_competition_log_league_night_4_2026_11_02.typ"
+#pagebreak()
+#notebook-date.update("November 9, 2026")
+#include "sections/40_competition_log_finals_2026_11_09.typ"
+#pagebreak()

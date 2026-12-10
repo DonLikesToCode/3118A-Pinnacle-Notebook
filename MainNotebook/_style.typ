@@ -51,7 +51,7 @@
 }
 
 // --- SIGNATURE GENERATION UTILITY (Rule 2: ACTIVE LOGS ONLY) ------------------
-#let sign-page(author, witness) = {
+#let sign-page(author, witness, log-date) = {
   v(20pt)
   line(length: 100%, stroke: 0.5pt + rgb("#334155"))
   v(5pt)
@@ -59,8 +59,8 @@
     #grid(
       columns: (1fr, 1fr),
       gutter: 20pt,
-      [Written By: #underline(stroke: 0.5pt + rgb("#94A3B8"))[#author] \ Date: #datetime.today().display()],
-      [Witnessed By: #underline(stroke: 0.5pt + rgb("#94A3B8"))[#witness] \ Date: #datetime.today().display()]
+      [Written By: #underline(stroke: 0.5pt + rgb("#94A3B8"))[#author] \ Date: #log-date],
+      [Witnessed By: #underline(stroke: 0.5pt + rgb("#94A3B8"))[#witness] \ Date: #log-date]
     )
   ]
 }

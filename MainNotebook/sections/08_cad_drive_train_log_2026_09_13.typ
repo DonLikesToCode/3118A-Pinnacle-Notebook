@@ -67,4 +67,4 @@ We laid out a chassis that is 15.5 inches long and 13.5 inches wide. It uses 2.7
   ) <fig-screw-joint-cross-section>
 ]
 
-#sign-page("Don Dao", "Zaid Asad")
+#sign-page("Don Dao", "Zaid Asad", "September 13, 2026")
